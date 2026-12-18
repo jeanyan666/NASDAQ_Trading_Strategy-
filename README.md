@@ -115,11 +115,10 @@ nasdaq_strategy/
 ├── static/index.html            # 零依赖前端工作台（4均线+双RV图、只读冻结参数、一键备份）
 ├── backups/
 │   └── user_ledger.json         # 自动同步的轻量个人账本（持仓 + 样本外调仓流水）
-├── audit_data.py                # 数据连续性与 QDII 净值滞后审计
+├── audit_data.py                # SQLite 数据完整性、复权连续性与 QDII 净值滞后审计
 ├── backtest_40y.py              # 40 年分时代检验、参数高原与 T+2 延迟压力测试
 ├── backtest_ashare.py           # 统一 SQLite v3.0 双口径回测 CLI（与工作台完全一致）
-├── backtest_premium_guard.py    # 统一 SQLite v3.0 高溢价护栏对称对比 CLI
-└── data/                        # 原始离线 CSV 备份
+└── backtest_premium_guard.py    # 统一 SQLite v3.0 高溢价护栏对称对比 CLI
 ```
 
 完整技术设计、审计修复与运维架构见：[docs/TECHNICAL_DESIGN.md](docs/TECHNICAL_DESIGN.md)。
