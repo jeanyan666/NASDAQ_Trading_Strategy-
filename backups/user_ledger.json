@@ -1,0 +1,17 @@
+{
+  "schema_version": "v3.0",
+  "exported_at": "2026-12-18 11:02:16",
+  "portfolio_state": {
+    "id": 1,
+    "cash_rmb": 100000.0,
+    "held_code": "",
+    "held_shares": 0.0,
+    "guard_mode": "P2",
+    "target_vol": 0.15,
+    "swap_thresh": 0.02,
+    "deadband": 0.1,
+    "updated_at": "2026-12-17 04:20:11",
+    "strategy_mode": "ensemble"
+  },
+  "trade_log": []
+}
